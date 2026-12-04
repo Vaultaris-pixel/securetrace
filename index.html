@@ -1,11 +1,10 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SecureTrace | Digital Safety Consultations</title>
+<title>SnapHack | Private Consultation</title>
 
 <style>
 * {
@@ -22,186 +21,226 @@ body {
 }
 
 header {
-  background: #ffffff;
-  padding: 18px 7%;
+  background: white;
+  padding: 20px 7%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0,0,0,.05);
 }
 
 .logo {
-  font-size: 23px;
-  font-weight: bold;
+  font-size: 25px;
+  font-weight: 800;
   color: #102b55;
+  letter-spacing: -.5px;
 }
 
 .logo span {
   color: #1764d8;
 }
 
-nav a {
-  text-decoration: none;
-  color: #253858;
-  margin-left: 22px;
-  font-size: 14px;
-}
-
 .hero {
   background: linear-gradient(120deg,#10294f,#174e91);
   color: white;
-  padding: 90px 8%;
+  padding: 75px 22px;
   text-align: center;
 }
 
 .hero h1 {
-  font-size: 40px;
-  max-width: 750px;
-  margin: auto;
+  font-size: 36px;
   line-height: 1.2;
+  max-width: 650px;
+  margin: auto;
 }
 
 .hero p {
-  max-width: 600px;
-  margin: 20px auto;
-  color: #e1eaf8;
-  font-size: 17px;
+  max-width: 530px;
+  margin: 18px auto 25px;
+  color: #e2eaf7;
+  font-size: 16px;
 }
 
 .button {
   display: inline-block;
+  padding: 14px 25px;
   background: #2475e8;
   color: white;
-  padding: 14px 28px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
   border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .button:hover {
   background: #145ac0;
 }
 
-.features {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-  padding: 55px 7%;
-}
-
-.feature {
-  background: white;
-  padding: 28px;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 4px 18px rgba(0,0,0,0.04);
-}
-
-.feature h3 {
-  color: #143765;
-  margin-bottom: 10px;
-}
-
-section.consultation {
-  padding: 65px 20px;
-  text-align: center;
+.consultation {
+  padding: 55px 18px 75px;
 }
 
 .consultation h2 {
-  font-size: 30px;
-  margin-bottom: 10px;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 8px;
 }
 
-.consultation > p {
+.subtitle {
+  text-align: center;
   color: #667085;
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .form-container {
   background: white;
-  max-width: 600px;
+  max-width: 570px;
   margin: auto;
-  padding: 30px;
-  border-radius: 13px;
-  text-align: left;
-  box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.06);
 }
 
-.form-container label {
+.progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.progress span {
+  font-size: 13px;
+  color: #8994a7;
+}
+
+.progress .active {
+  color: #1764d8;
+  font-weight: bold;
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+.step h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+  color: #142e55;
+}
+
+.step-description {
+  color: #758096;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+label {
   display: block;
   font-weight: bold;
-  margin: 15px 0 7px;
+  font-size: 14px;
+  margin: 16px 0 7px;
 }
 
-.form-container input,
-.form-container textarea,
-.form-container select {
+input, select, textarea {
   width: 100%;
   padding: 14px;
   border: 1px solid #d8dfeb;
   border-radius: 7px;
   font-size: 15px;
-  background: #fff;
+  outline: none;
+  background: white;
+  color: #17233d;
 }
 
-.form-container textarea {
-  min-height: 110px;
+input:focus, select:focus, textarea:focus {
+  border-color: #2475e8;
+}
+
+textarea {
+  min-height: 115px;
   resize: vertical;
 }
 
-.form-container button {
-  width: 100%;
-  margin-top: 22px;
-  font-size: 16px;
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.form-buttons button {
+  flex: 1;
+}
+
+.back {
+  background: #e9eef6;
+  color: #243c60;
+}
+
+.back:hover {
+  background: #dce5f2;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #667085;
+}
+
+.consent input {
+  width: auto;
+  margin-top: 4px;
 }
 
 .notice {
+  text-align: center;
   font-size: 12px;
-  color: #667085;
-  margin-top: 15px;
+  color: #758096;
+  margin-top: 20px;
 }
 
 #success {
   display: none;
-  background: #e7f7ed;
-  color: #176b3a;
-  padding: 20px;
-  border-radius: 8px;
-  margin-top: 20px;
   text-align: center;
+  padding: 30px 10px;
+}
+
+.success-icon {
+  font-size: 55px;
+  color: #16a36a;
+}
+
+#success h2 {
+  color: #143765;
+  margin: 12px 0;
 }
 
 footer {
   background: #10294f;
   color: #dce6f4;
+  padding: 25px;
   text-align: center;
-  padding: 28px 15px;
   font-size: 13px;
 }
 
-@media(max-width:700px) {
-  nav a {
-    margin-left: 8px;
-    font-size: 12px;
-  }
-
-  .hero {
-    padding: 70px 20px;
-  }
-
+@media(max-width:600px) {
   .hero h1 {
-    font-size: 31px;
-  }
-
-  .features {
-    grid-template-columns: 1fr;
-    padding: 30px 20px;
+    font-size: 30px;
   }
 
   .form-container {
-    padding: 22px;
+    padding: 22px 17px;
+  }
+
+  .consultation h2 {
+    font-size: 25px;
   }
 }
 </style>
@@ -210,124 +249,217 @@ footer {
 <body>
 
 <header>
-  <div class="logo">Secure<span>Trace</span></div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#consultation">Contact</a>
-  </nav>
+  <div class="logo">Snap<span>Safe</span></div>
 </header>
 
-<section class="hero" id="home">
-  <h1>Professional Digital Safety Consultations</h1>
+<section class="hero">
+  <h1>Private Snapchat Safety Consultation</h1>
 
   <p>
-    Get guidance on online safety, digital privacy
-    and publicly available information through a
-    professional consultation.
+    Get guidance with Snapchat account security,
+    privacy concerns and online safety.
+    Submit your consultation request today.
   </p>
 
   <a href="#consultation" class="button">
-    Request a Consultation →
+    Get Started →
   </a>
-</section>
-
-<section class="features" id="services">
-
-  <div class="feature">
-    <h3>Digital Safety</h3>
-    <p>Understand online risks and learn how to protect yourself.</p>
-  </div>
-
-  <div class="feature">
-    <h3>Privacy Guidance</h3>
-    <p>Get professional guidance on protecting your digital privacy.</p>
-  </div>
-
-  <div class="feature">
-    <h3>Online Consultation</h3>
-    <p>Submit your questions and receive follow-up by email.</p>
-  </div>
-
 </section>
 
 <section class="consultation" id="consultation">
 
-  <h2>Request a Consultation</h2>
+  <h2>Submit Your Request</h2>
 
-  <p>
-    Complete the form below and our team will
-    review your request.
+  <p class="subtitle">
+    Complete the information below to get started.
   </p>
 
   <div class="form-container">
 
+    <div id="progress" class="progress">
+      <span id="label1" class="active">01 Personal Information</span>
+      <span id="label2">02 Consultation Details</span>
+    </div>
+
     <form id="requestForm">
 
-      <label>Full Name</label>
-      <input type="text" required placeholder="Enter your full name">
+      <!-- STEP ONE -->
 
-      <label>Email Address</label>
-      <input type="email" required placeholder="Enter your email">
+      <div class="step active" id="step1">
 
-      <label>Phone Number</label>
-      <input type="tel" required placeholder="Enter your phone number">
+        <h3>Your Information</h3>
 
-      <label>Country</label>
-      <input type="text" required placeholder="Your country">
+        <p class="step-description">
+          Please provide your contact information.
+        </p>
 
-      <label>Consultation Type</label>
-      <select required>
-        <option value="">Select a service</option>
-        <option>Digital Safety Guidance</option>
-        <option>Privacy Consultation</option>
-        <option>Public Information Review</option>
-        <option>Other Enquiry</option>
-      </select>
+        <label>Full Name</label>
+        <input type="text" id="fullName"
+        placeholder="Enter your full name" required>
 
-      <label>Describe Your Request</label>
-      <textarea required placeholder="Explain how we can assist you"></textarea>
+        <label>Email Address</label>
+        <input type="email" id="email"
+        placeholder="Enter your email address" required>
 
-      <label>
-        <input type="checkbox" required style="width:auto">
-        I confirm that my request is lawful and does not involve
-        unauthorized access to another person's private account.
-      </label>
+        <label>Phone Number</label>
+        <input type="tel" id="phone"
+        placeholder="Enter your phone number" required>
 
-      <button type="submit" class="button">
-        Submit Consultation Request →
-      </button>
+        <label>Country</label>
+        <input type="text" id="country"
+        placeholder="Enter your country" required>
 
-      <p class="notice">
-        Your information should be handled securely and
-        used only to respond to your consultation request.
-      </p>
+        <div class="form-buttons">
+          <button type="button" class="button"
+          onclick="nextStep()">
+            Continue →
+          </button>
+        </div>
+
+      </div>
+
+      <!-- STEP TWO -->
+
+      <div class="step" id="step2">
+
+        <h3>Consultation Details</h3>
+
+        <p class="step-description">
+          Tell us about the Snapchat safety assistance you need.
+        </p>
+
+        <label>Your Snapchat Username (Optional)</label>
+        <input type="text" id="username"
+        placeholder="Enter your own username">
+
+        <label>Consultation Type</label>
+
+        <select id="reason" required>
+          <option value="">Select a consultation type</option>
+          <option>My account security</option>
+          <option>Account recovery assistance</option>
+          <option>Privacy and safety concerns</option>
+          <option>Harassment or impersonation</option>
+          <option>Other enquiry</option>
+        </select>
+
+        <label>Additional Information</label>
+        <textarea id="details"
+        placeholder="Explain how we can assist you..."
+        required></textarea>
+
+        <div class="consent">
+          <input type="checkbox" id="consent" required>
+          <span>
+            I confirm that this request concerns lawful assistance
+            and does not seek unauthorized access to another
+            person's account or private information.
+          </span>
+        </div>
+
+        <div class="form-buttons">
+          <button type="button"
+          class="button back"
+          onclick="previousStep()">
+            ← Back
+          </button>
+
+          <button type="submit" class="button">
+            Submit Request →
+          </button>
+        </div>
+
+      </div>
 
     </form>
 
+    <!-- CONFIRMATION -->
+
     <div id="success">
-      <h3>Thank You!</h3>
+
+      <div class="success-icon">✓</div>
+
+      <h2>Request Received!</h2>
+
       <p>
+        Thank you for contacting SnapSafe.
         Your request has been received in this demonstration.
-        A working submission service will be connected before launch.
       </p>
+
+      <p style="margin-top:15px;color:#667085">
+        Our team will contact you through your provided
+        email address once the submission system is connected.
+      </p>
+
     </div>
 
+    <p class="notice">
+      Please do not submit passwords, verification codes
+      or another person's private account information.
+    </p>
+
   </div>
+
 </section>
 
 <footer>
-  <p>© 2026 SecureTrace. All Rights Reserved.</p>
-  <p>Digital Safety • Privacy • Professional Guidance</p>
+  <p>© 2026 SnapSafe. All Rights Reserved.</p>
+  <p>Digital Safety and Privacy Consultation</p>
 </footer>
 
 <script>
-document.getElementById("requestForm").addEventListener("submit", function(e) {
-  e.preventDefault();
 
-  document.getElementById("requestForm").style.display = "none";
-  document.getElementById("success").style.display = "block";
-});
+function nextStep() {
+
+  const form = document.getElementById("step1");
+
+  if (!form.querySelector("input").checkValidity()) {
+    form.querySelector("input").reportValidity();
+    return;
+  }
+
+  const inputs = form.querySelectorAll("input");
+
+  for (let input of inputs) {
+    if (!input.checkValidity()) {
+      input.reportValidity();
+      return;
+    }
+  }
+
+  document.getElementById("step1").classList.remove("active");
+  document.getElementById("step2").classList.add("active");
+
+  document.getElementById("label1").classList.remove("active");
+  document.getElementById("label2").classList.add("active");
+}
+
+function previousStep() {
+
+  document.getElementById("step2").classList.remove("active");
+  document.getElementById("step1").classList.add("active");
+
+  document.getElementById("label2").classList.remove("active");
+  document.getElementById("label1").classList.add("active");
+}
+
+document.getElementById("requestForm").addEventListener(
+  "submit", function(e) {
+
+    e.preventDefault();
+
+    if (!document.getElementById("step2").checkValidity()) {
+      document.getElementById("step2").reportValidity();
+      return;
+    }
+
+    document.getElementById("requestForm").style.display = "none";
+    document.getElementById("progress").style.display = "none";
+    document.getElementById("success").style.display = "block";
+
+  }
+);
+
 </script>
 
 </body>
